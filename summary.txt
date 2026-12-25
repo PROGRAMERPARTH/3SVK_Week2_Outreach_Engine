@@ -1,0 +1,7 @@
+What I built: A Google Sheets script that prepares emails for good leads (score 70 or more), tracks replies, and flags leads who don't respond within 48 hours.
+
+How I stopped duplicate emails: The script marks each lead before sending. If it runs again, it skips leads already marked, so no one is emailed twice.
+
+How I tested the webhook: I used testDoPost() to send sample messages, including correct ones, a wrong password (token), broken data and a repeated event. The script should accept the good ones and reject or ignore the rest.
+
+What I learned: Automation should be safe to run again, incoming data should be checked, and testing should use fake data with real sending turned off.
